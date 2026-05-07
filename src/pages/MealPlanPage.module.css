@@ -1,0 +1,54 @@
+/* MealPlanPage.module.css */
+
+.container {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.addButton {
+  margin-bottom: 24px;
+}
+
+.weekNavigator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.weekRange {
+  font-weight: bold;
+  min-width: 120px;
+  text-align: center;
+}
+
+.cardGrid {
+  margin-top: 24px;
+}
+
+.cardExtra {
+  font-weight: bold;
+}
+
+.mealItem {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modalSelect {
+  width: 100%;
+}
+
+.spinnerCentered {
+  margin: 50px auto;
+  display: block;
+}

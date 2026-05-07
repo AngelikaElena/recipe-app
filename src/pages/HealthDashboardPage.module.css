@@ -1,0 +1,36 @@
+/* HealthDashboardPage.module.css */
+
+.container {
+  padding: 24px;
+}
+
+.spinner {
+  margin: 50px auto;
+  display: block;
+}
+
+.statisticRow {
+  margin-top: 24px;
+}
+
+.card {
+  /* Базовый стиль карточки (опционально) */
+  margin-bottom: 0;
+}
+
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.emptyHistory {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+}
+
+.modalForm {
+  /* Дополнительные стили для формы в модалке, если нужны */
+}

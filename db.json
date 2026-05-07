@@ -1,0 +1,382 @@
+{
+  "recipes": [],
+  "customRecipes": [
+    {
+      "name": "Салат с креветками",
+      "ingredients": [
+        "креветки",
+        "помидоры",
+        "листья салата"
+      ],
+      "instructions": "нарезать и перемешать",
+      "prepTime": "15",
+      "caloriesPerServing": 625,
+      "vitamins": [
+        "E",
+        "K",
+        "A"
+      ],
+      "imageUrl": "https://avatars.mds.yandex.net/i?id=d47aca45913d24e667f89007ba9792ce_l-9856531-images-thumbs&n=13",
+      "userId": 1,
+      "id": "xenBtyHdyTU"
+    },
+    {
+      "name": "Мой омлет",
+      "ingredients": [
+        "молоко",
+        "яйцо"
+      ],
+      "instructions": "смешать",
+      "prepTime": "9",
+      "caloriesPerServing": 551,
+      "vitamins": [
+        "A",
+        "B12",
+        "D"
+      ],
+      "imageUrl": "https://avatars.mds.yandex.net/get-entity_search/10843572/1265075550/S600xU_2x",
+      "userId": 1,
+      "id": "Mu87pEXG7iU"
+    },
+    {
+      "name": "Паста с креветками",
+      "ingredients": [
+        "спагетти — 250 г;\nкреветки (очищенные) — 300 г;\nсливки (жирность 20–30%) — 200 мл;\nчеснок — 3 зубчика;\nлук-шалот — 1 штука (по желанию);\nоливковое масло — 2 ст. л.;\nтёртый пармезан — 50 г;\nсоль и чёрный перец — по вкусу;\nсвежий базилик или петрушка — для подачи;\nлимонный сок — 1 ч. л."
+      ],
+      "instructions": "Отварите спагетти до состояния al dente в подсоленной воде. Слейте воду, оставив 50 мл для соуса.\n\nВ сковороде разогрейте оливковое масло. Обжарьте креветки по 1–2 минуты с каждой стороны до розового цвета, затем отложите в сторону.\n\nВ ту же сковороду добавьте мелко нарезанный чеснок и лук‑шалот, обжарьте до мягкости (около 2 минут).\n\nВлейте сливки, добавьте лимонный сок, соль и перец. Доведите до лёгкого кипения, уменьшите огонь и тушите 3–4 минуты (до загустения соуса).\n\nВерните креветки в сковороду, перемешайте и прогрейте 1–2 минуты.\n\nДобавьте спагетти, перемешайте с соусом (при необходимости разбавьте водой от варки).\n\nПодавайте, посыпав пармезаном и украсив зеленью.",
+      "prepTime": "30",
+      "caloriesPerServing": 442,
+      "vitamins": [
+        "B6",
+        "A",
+        "B12",
+        "K"
+      ],
+      "imageUrl": "https://avatars.mds.yandex.net/get-vertis-journal/4220003/6f96fc8e-a46e-46b7-a4d3-c7f2a8844d83.jpg/1600x1600",
+      "userId": 1,
+      "id": "PuwquADGZho"
+    }
+  ],
+  "favorites": [
+    {
+      "apiRecipeId": 1,
+      "title": "Куриный суп",
+      "image": "https://avatars.mds.yandex.net/get-entity_search/1720441/1213245279/S600xU_2x",
+      "prepTime": 60,
+      "calories": 250,
+      "vitamins": [
+        "A",
+        "B6",
+        "C"
+      ],
+      "ingredients": [
+        "курица",
+        "морковь",
+        "лук",
+        "картофель",
+        "зелень"
+      ],
+      "instructions": "Сварить бульон, добавить овощи.",
+      "userId": 1,
+      "id": "YzYNb1ISRsk"
+    },
+    {
+      "apiRecipeId": 2,
+      "title": "Борщ",
+      "image": "https://avatars.mds.yandex.net/get-entity_search/2265709/1243844058/S600xU_2x",
+      "prepTime": 90,
+      "calories": 300,
+      "vitamins": [
+        "A",
+        "C",
+        "K"
+      ],
+      "ingredients": [
+        "свекла",
+        "капуста",
+        "морковь",
+        "картофель",
+        "томатная паста"
+      ],
+      "instructions": "Сварить бульон, добавить овощи.",
+      "userId": 1,
+      "id": "XoJZdQgfr1M"
+    },
+    {
+      "apiRecipeId": 4,
+      "title": "Суп-пюре тыквенный",
+      "image": "https://avatars.mds.yandex.net/get-vertis-journal/3911415/fbb6a65b-f670-4750-96d6-ed1d19c1475e.jpg/1600x1600",
+      "prepTime": 40,
+      "calories": 180,
+      "vitamins": [
+        "A",
+        "E"
+      ],
+      "ingredients": [
+        "тыква",
+        "сливки",
+        "лук",
+        "чеснок"
+      ],
+      "instructions": "Варить, затем взбить блендером.",
+      "userId": 1,
+      "id": "sP4Fcw3_zoM"
+    },
+    {
+      "apiRecipeId": 18,
+      "title": "Чизкейк",
+      "image": "https://avatars.mds.yandex.net/i?id=781cc39f4ebc4887b10ac44347493c26_l-11388048-images-thumbs&n=13",
+      "prepTime": 60,
+      "calories": 400,
+      "vitamins": [
+        "A",
+        "B2"
+      ],
+      "ingredients": [
+        "сыр филадельфия",
+        "печенье",
+        "сливки"
+      ],
+      "instructions": "Запекать в духовке.",
+      "userId": 1,
+      "id": "YLELJ6n5XFE"
+    },
+    {
+      "apiRecipeId": 14,
+      "title": "Учпочмак",
+      "image": "https://avatars.mds.yandex.net/i?id=e0848e2a5bacde76860ea6696499b504_l-5246115-images-thumbs&n=13",
+      "prepTime": 90,
+      "calories": 480,
+      "vitamins": [
+        "B6",
+        "B12"
+      ],
+      "ingredients": [
+        "тесто",
+        "картофель",
+        "баранина",
+        "лук"
+      ],
+      "instructions": "Выпекать в духовке 40 минут.",
+      "userId": 1,
+      "id": "Holl4625dV0"
+    },
+    {
+      "apiRecipeId": 16,
+      "title": "Блины",
+      "image": "https://avatars.mds.yandex.net/get-entity_search/2338423/1236971336/S600xU_2x",
+      "userId": 1,
+      "id": "NwmWbfZS82Q"
+    }
+  ],
+  "mealPlan": [
+    {
+      "date": "2026-05-11",
+      "mealType": "breakfast",
+      "recipeId": "1",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 350,
+      "userId": 1,
+      "id": "01bqqQw17Zw"
+    },
+    {
+      "date": "2026-05-06",
+      "mealType": "breakfast",
+      "recipeId": "Mu87pEXG7iU",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 551,
+      "userId": 1,
+      "id": "5qL__w6T99c"
+    },
+    {
+      "date": "2026-05-03",
+      "mealType": "breakfast",
+      "recipeId": "Mu87pEXG7iU",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 551,
+      "userId": 1,
+      "id": "eosNawBCi7M"
+    },
+    {
+      "date": "2026-05-03",
+      "mealType": "lunch",
+      "recipeId": "PuwquADGZho",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 442,
+      "userId": 1,
+      "id": "WoEtA6_S2ro"
+    },
+    {
+      "date": "2026-05-04",
+      "mealType": "breakfast",
+      "recipeId": "Mu87pEXG7iU",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 551,
+      "userId": 1,
+      "id": "YFxCCbrxUuw"
+    },
+    {
+      "date": "2026-05-05",
+      "mealType": "breakfast",
+      "recipeId": "16",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 200,
+      "userId": 1,
+      "id": "-PhdRGvblno"
+    },
+    {
+      "date": "2026-05-03",
+      "mealType": "dinner",
+      "recipeId": "4",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 180,
+      "userId": 1,
+      "id": "Eu91B4YqFaA"
+    },
+    {
+      "date": "2026-05-04",
+      "mealType": "lunch",
+      "recipeId": "PuwquADGZho",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 442,
+      "userId": 1,
+      "id": "8nrOR8aLgx4"
+    },
+    {
+      "date": "2026-05-04",
+      "mealType": "dinner",
+      "recipeId": "4",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 180,
+      "userId": 1,
+      "id": "VyOpgwRXPTU"
+    },
+    {
+      "date": "2026-05-05",
+      "mealType": "lunch",
+      "recipeId": "2",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 300,
+      "userId": 1,
+      "id": "xb2q9v2PKHU"
+    },
+    {
+      "date": "2026-05-05",
+      "mealType": "dinner",
+      "recipeId": "xenBtyHdyTU",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 625,
+      "userId": 1,
+      "id": "s9OmcL_Y6xs"
+    },
+    {
+      "date": "2026-05-06",
+      "mealType": "lunch",
+      "recipeId": "1",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 250,
+      "userId": 1,
+      "id": "iTJNCUvnYiA"
+    },
+    {
+      "date": "2026-05-06",
+      "mealType": "dinner",
+      "recipeId": "4",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 180,
+      "userId": 1,
+      "id": "wty_VfkW-k0"
+    },
+    {
+      "date": "2026-05-07",
+      "mealType": "breakfast",
+      "recipeId": "18",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 400,
+      "userId": 1,
+      "id": "Ty2P95f8tLo"
+    },
+    {
+      "date": "2026-05-07",
+      "mealType": "breakfast",
+      "recipeId": "14",
+      "recipeSource": "favorite",
+      "servings": 1,
+      "calories": 480,
+      "userId": 1,
+      "id": "k1r7vaC3eCQ"
+    },
+    {
+      "date": "2026-05-07",
+      "mealType": "snack",
+      "recipeId": "_BOfMUn4eU0",
+      "recipeSource": "custom",
+      "servings": 1,
+      "calories": 443,
+      "userId": 1,
+      "id": "cIEJIOKNNOw"
+    }
+  ],
+  "healthData": [
+    {
+      "id": "1",
+      "userId": 1,
+      "profile": {
+        "userId": 1,
+        "sex": "female",
+        "age": "22",
+        "height": "170",
+        "weight": 60,
+        "activityLevel": "moderate",
+        "goal": "maintenance",
+        "dailyCalorieTarget": 2157
+      },
+      "weightHistory": [
+        {
+          "date": "2026-05-06",
+          "weight": "60"
+        },
+        {
+          "date": "2026-05-05",
+          "weight": "62"
+        },
+        {
+          "date": "2026-05-02",
+          "weight": "63"
+        },
+        {
+          "date": "2026-05-03",
+          "weight": "66"
+        },
+        {
+          "date": "2026-05-04",
+          "weight": "65"
+        }
+      ],
+      "foodDiary": [
+        {
+          "date": "2026-05-05",
+          "mealType": "breakfast",
+          "customName": "Мой омлет",
+          "calories": "200",
+          "id": "1777922239073"
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

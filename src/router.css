@@ -1,0 +1,56 @@
+/* src/router.css */
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.sider {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+  z-index: 100;
+}
+
+.logo-container {
+  padding: 20px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 16px;
+}
+
+.logo-icon {
+  font-size: 28px;
+  color: #52c41a;
+}
+
+.logo-title {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.main-layout {
+  margin-left: 250px;
+}
+
+.main-header {
+  background: #fff;
+  padding: 0 24px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+}
+
+.main-header-title {
+  margin: 0;
+}
+
+.main-content {
+  margin: 24px;
+  background: #fff;
+  min-height: 280px;
+}
